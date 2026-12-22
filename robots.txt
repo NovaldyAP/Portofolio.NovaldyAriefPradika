@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://novaldyap.github.io/Portofolio.NovaldyAriefPradika/sitemap.xml
